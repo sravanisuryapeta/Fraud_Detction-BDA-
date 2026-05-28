@@ -1,0 +1,11 @@
+{
+    "email": {
+        "enabled": false,
+        "from_email": "your_email@gmail.com",
+        "to_email": "alert_recipient@example.com",
+        "smtp_server": "smtp.gmail.com",
+        "username": "your_email@gmail.com",
+        "password": "your_app_password"
+    },
+    "slack_webhook": "https://hooks.slack.com/services/your/webhook/url"
+}
